@@ -4,7 +4,7 @@
 # its publish script; add a path here only when that script starts publishing it.
 set -eu
 cd "$(dirname "$0")"
-allowed='^(README\.md|LICENSE|check\.sh|\.gitignore|server\.json|plugin\.json|mcp\.json|assets/logo\.png|skills/wordofagent/SKILL\.md|\.githooks/pre-commit|\.github/workflows/check\.yml)$'
+allowed='^(README\.md|LICENSE|check\.sh|\.gitignore|server\.json|plugin\.json|mcp\.json|assets/logo\.png|skills/[a-z0-9-]+/SKILL\.md|\.claude-plugin/(plugin|marketplace)\.json|\.githooks/pre-commit|\.github/workflows/check\.yml)$'
 files=$(if [ "${1:-}" = --staged ]; then git diff --cached --name-only --diff-filter=ACMR; else git ls-files; fi)
 bad=$(printf '%s\n' "$files" | grep -Ev "$allowed" | grep -v '^$' || true)
 if [ -n "$bad" ]; then

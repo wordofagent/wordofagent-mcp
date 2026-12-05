@@ -1,0 +1,26 @@
+{
+  "name": "wordofagent",
+  "displayName": "Word of Agent",
+  "version": "1.0.0",
+  "description": "Checks if search engines and AI assistants can find, read and recommend a site, and what to change.",
+  "author": {
+    "name": "Word of Agent",
+    "email": "support@wordofagent.app",
+    "url": "https://wordofagent.app"
+  },
+  "homepage": "https://wordofagent.app/connector",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "ai search",
+    "visibility",
+    "small business",
+    "marketing"
+  ],
+  "mcpServers": {
+    "wordofagent": {
+      "type": "http",
+      "url": "https://app.wordofagent.app/mcp"
+    }
+  }
+}

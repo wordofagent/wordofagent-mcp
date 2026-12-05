@@ -1,0 +1,18 @@
+{
+  "name": "wordofagent",
+  "owner": {
+    "name": "Word of Agent",
+    "email": "support@wordofagent.app",
+    "url": "https://wordofagent.app"
+  },
+  "description": "Word of Agent for Claude Code: the connector and its skills.",
+  "plugins": [
+    {
+      "name": "wordofagent",
+      "source": "./",
+      "description": "Checks if search engines and AI assistants can find, read and recommend a site, and what to change.",
+      "version": "1.0.0",
+      "category": "marketing"
+    }
+  ]
+}

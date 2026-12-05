@@ -18,13 +18,23 @@ https://app.wordofagent.app/mcp
 ```
 
 You sign in to Word of Agent and choose which account the assistant may use. A free account is enough to start:
-sign up at [wordofagent.app](https://wordofagent.app) with your email and add your site.
+[sign up](https://app.wordofagent.app/sign-up?src=github-wordofagent-mcp) with your email and add your site. To
+see first what it checks, run the [free check](https://wordofagent.app/check?utm_source=github-wordofagent-mcp) on
+your site, no sign-up needed.
 
 - **Claude:** Settings, Connectors, Add custom connector, paste the address, then Connect.
 - **ChatGPT:** Settings, Apps and Connectors, Create (turn on developer mode under Advanced if you do not see it),
   and use the same address.
-- **Claude Code, Codex and other agents:** add it as a remote MCP server with that address; they open the sign-in
-  in your browser. For example, `claude mcp add --transport http wordofagent https://app.wordofagent.app/mcp`.
+- **Claude Code:** this repository is a plugin marketplace. Install the connector and the skills in one step:
+
+  ```
+  claude plugin marketplace add wordofagent/wordofagent-mcp
+  claude plugin install wordofagent
+  ```
+
+  Claude Code opens the sign-in in your browser the first time.
+- **Codex and other agents:** add it as a remote MCP server with that address; they open the sign-in in your
+  browser. In Claude Code without the plugin: `claude mcp add --transport http wordofagent https://app.wordofagent.app/mcp`.
 
 ## What your assistant can do with it
 
@@ -52,7 +62,9 @@ sign up at [wordofagent.app](https://wordofagent.app) with your email and add yo
 |---|---|
 | `server.json` | The entry in the [MCP Registry](https://registry.modelcontextprotocol.io) (`app.wordofagent/wordofagent`) |
 | `plugin.json`, `mcp.json` | The plugin manifest and its MCP server |
+| `.claude-plugin/` | The Claude Code plugin and marketplace manifests |
 | `skills/wordofagent` | The skill for agents: what Word of Agent does and which tool to call for each piece of work |
+| `skills/…` (the others) | Short entry skills for common questions, each pointing to the tools that answer it |
 
 The playbooks for each kind of work are served by the connector itself (`get_playbook`), to signed-in accounts.
 
