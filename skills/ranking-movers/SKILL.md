@@ -14,4 +14,5 @@ Word of Agent reads the site's own Search Console.
 3. A drop across most searches in the same week points to a Google update or a site-wide problem. A drop on a few
    pages points to those pages.
 
-If it says Search Console isn't connected, the owner connects it in Word of Agent (Settings). The broad `wordofagent` skill covers everything else.
+If it says Search Console isn't connected, the owner connects it in Word of Agent (Settings), or exports the
+Performance report with Compare on and you send the zip with `import_search_export`. The broad `wordofagent` skill covers everything else.
